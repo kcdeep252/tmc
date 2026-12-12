@@ -128,9 +128,22 @@ a {
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 20px;
 }
-
+.main-nav button{
+    background: none;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.main-nav button:hover{
+    background: rgb(9, 9, 171);
+    color: white;
+}
 .main-nav a {
     position: relative;
 
@@ -943,6 +956,7 @@ a {
    13. FOOTER
 ========================================= */
 
+
 * {
   margin: 0;
   padding: 0;
@@ -1011,6 +1025,24 @@ a {
   padding: 22px 10px;
   color: #aab6c7;
   font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .school-footer {
+    padding: 40px 7% 0;
+  }
 }
 
 
