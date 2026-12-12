@@ -943,41 +943,74 @@ a {
    13. FOOTER
 ========================================= */
 
-.site-footer {
-    background: #102f50;
-    color: white;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.school-footer {
+  background: #17243a;
+  color: #fff;
+  padding: 55px 8% 0;
+  font-family: Arial, sans-serif;
 }
 
 .footer-container {
-    max-width: 1200px;
-
-    margin: 0 auto;
-    padding: 35px 30px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 35px;
+  padding-bottom: 45px;
 }
 
-.footer-brand {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-}
-
-.footer-brand h3 {
-    font-size: 14px;
+.footer-brand h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
 }
 
 .footer-brand p {
-    color: #a9c6e0;
-    font-size: 11px;
+  color: #bdc8d8;
+  margin-bottom: 10px;
+  font-size: 14px;
 }
 
-.footer-copy {
-    color: #b5c7d9;
-    font-size: 11px;
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 17px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footer-links a,
+.footer-contact a {
+  display: block;
+  color: #bdc8d8;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 13px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #55baff;
+  padding-left: 5px;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  color: #bdc8d8;
+  margin-bottom: 12px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #3b4960;
+  text-align: center;
+  padding: 22px 10px;
+  color: #aab6c7;
+  font-size: 13px;
 }
 
 
